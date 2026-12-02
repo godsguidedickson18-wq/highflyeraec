@@ -32,7 +32,7 @@ function toast(msg) {
   toastTimer = setTimeout(() => t.classList.remove('on'), 4200);
 }
 function showBank() {
-  toast('GTBank · Account Name: Highflyer Adult Education Centre · Acct: YOUR_ACCOUNT_NUMBER · Thank you! 💛');
+  toast('GTBank · Account Name: Highflyer Adult Literacy Hub · Acct: YOUR_ACCOUNT_NUMBER · Thank you! 💛');
 }
 
 /* ── FAQ ── */
@@ -217,7 +217,7 @@ const ARTICLES = [
     title: 'Our 2026 Intake Is Now Open — More Classes Than Ever Before',
     img: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1200&auto=format&fit=crop&q=80',
     content: `
-      <p>We are thrilled to announce that Highflyer Adult Education Centre's 2026 intake is officially open — and this year, we are bigger and better than ever.</p>
+      <p>We are thrilled to announce that Highflyer Adult Literacy Hub's 2026 intake is officially open — and this year, we are bigger and better than ever.</p>
       <p>For the first time, we are running <strong>Saturday morning sessions</strong> at our Rumuogholu Centre, specifically designed for learners whose weekday schedules make it impossible to attend Monday–Thursday classes. These sessions run from 9:00 AM to 1:00 PM and cover Foundation and Builder's Class levels.</p>
       <p>We are also opening our <strong>new Eleme Foundation cohort</strong> — bringing our teaching closer to communities in the eastern axis of Port Harcourt who have always had to travel. The Eleme Outreach Centre will begin accepting learners from May 2026.</p>
       <h3>Why now?</h3>
@@ -239,7 +239,7 @@ const ARTICLES = [
     title: 'How Highflyer Is Reaching the Communities That Need Us Most',
     img: 'https://images.unsplash.com/photo-1560252829-804f1aedf1be?w=1200&auto=format&fit=crop&q=80',
     content: `
-      <p>Since 2022, Highflyer Adult Education Centre has been teaching adults to read, write, and communicate in a single room behind Town Hall, 26 Rumuogholu Road. But the people who need us most are not always the ones who find us first.</p>
+      <p>Since 2022, Highflyer Adult Literacy Hub has been teaching adults to read, write, and communicate in a single room behind Town Hall, 26 Rumuogholu Road. But the people who need us most are not always the ones who find us first.</p>
       <p>They are the market trader who walks past our signpost every morning but has never felt brave enough to stop. The church member who mouths the hymns from memory because they cannot read the words. The grandfather who nods along when his grandchildren read their schoolwork aloud — hoping no one notices.</p>
       <p>Reaching those people requires more than a website and a phone number. It requires going to where they already are.</p>
       <h3>Taking the message to the market</h3>

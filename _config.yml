@@ -1,8 +1,8 @@
 # ─────────────────────────────────────────────────────────────────────────────
-# Highflyer Adult Education Centre — GitHub Pages Configuration
+# Highflyer Adult Literacy Hub — GitHub Pages Configuration
 # ─────────────────────────────────────────────────────────────────────────────
 
-title: "Highflyer Adult Education Centre"
+title: "Highflyer Adult Literacy Hub"
 tagline: "Rise Above Limits."
 description: >
   Affordable adult literacy classes in Port Harcourt, Rivers State, Nigeria.
@@ -13,7 +13,7 @@ baseurl: "/highflyeraec"
 
 # ── Site identity ──────────────────────────────────────────────────────────────
 author:
-  name: "Highflyer Adult Education Centre"
+  name: "Highflyer Adult Literacy Hub"
   email: "hello@highflyeraec.org"
 
 lang: "en-NG"

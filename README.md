@@ -1,4 +1,4 @@
-# 📚 Highflyer Adult Education Centre — Website
+# 📚 Highflyer Adult Literacy Hub — Website
 
 **Teaching adults to read, write, and communicate with confidence since 2009.**
 Port Harcourt, Rivers State, Nigeria.
@@ -13,7 +13,7 @@ Port Harcourt, Rivers State, Nigeria.
 
 ## 📋 About This Project
 
-This is the official website of **Highflyer Adult Education Centre**, a free adult literacy centre in Port Harcourt, Rivers State, Nigeria. The site is a single-page application built in pure HTML, CSS, and JavaScript — no frameworks, no build tools, no dependencies beyond Google Fonts.
+This is the official website of **Highflyer Adult Literacy Hub**, a free adult literacy centre in Port Harcourt, Rivers State, Nigeria. The site is a single-page application built in pure HTML, CSS, and JavaScript — no frameworks, no build tools, no dependencies beyond Google Fonts.
 
 It is hosted entirely on **GitHub Pages** and requires zero server infrastructure.
 
@@ -101,7 +101,7 @@ cd highflyeraec.github.io
 
 # Copy all files into this folder, then:
 git add .
-git commit -m "Launch: Highflyer Adult Education Centre website"
+git commit -m "Launch: Highflyer Adult Literacy Hub website"
 git push origin main
 ```
 
@@ -162,7 +162,7 @@ Then add the GA4 script tag just before `</head>` in `index.html`.
 ### Update Bank Details for Donations
 Search for:
 ```
-Bank: GTBank · Account: Highflyer Adult Education Centre · Number: 0123456789
+Bank: GTBank · Account: Highflyer Adult Literacy Hub · Number: 0123456789
 ```
 Replace with the real bank details.
 
@@ -210,7 +210,7 @@ This site is built with the following accessibility features:
 
 ## 📞 Contact
 
-**Highflyer Adult Education Centre**
+**Highflyer Adult Literacy Hub**
 Behind Rumuola Baptist Church, Rumuola Road,
 Port Harcourt, Rivers State, Nigeria.
 
@@ -222,7 +222,7 @@ Port Harcourt, Rivers State, Nigeria.
 
 ## 📜 Licence
 
-This website was built for Highflyer Adult Education Centre. All content, stories, and design are the property of Highflyer Adult Education Centre. Not for redistribution without permission.
+This website was built for Highflyer Adult Literacy Hub. All content, stories, and design are the property of Highflyer Adult Literacy Hub. Not for redistribution without permission.
 
 ---
 

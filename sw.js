@@ -1,5 +1,5 @@
 /**
- * Highflyer Adult Education Centre — Service Worker
+ * Highflyer Adult Literacy Hub — Service Worker
  * Strategy:
  *   HTML pages   → Network-first  (always try to get fresh content)
  *   CSS / JS     → Cache-first    (fast, stable assets)
@@ -203,7 +203,7 @@ self.addEventListener('push', event => {
   if (!event.data) return;
   const data = event.data.json();
   self.registration.showNotification(data.title || 'Highflyer AEC', {
-    body:    data.body    || 'You have a new message from Highflyer Adult Education Centre.',
+    body:    data.body    || 'You have a new message from Highflyer Adult Literacy Hub.',
     icon:    `${BASE}/icons/icon-192x192.png`,
     badge:   `${BASE}/icons/icon-72x72.png`,
     vibrate: [200, 100, 200],

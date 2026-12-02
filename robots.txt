@@ -1,5 +1,5 @@
 # ─────────────────────────────────────────────────────────────────────────────
-# robots.txt — Highflyer Adult Education Centre
+# robots.txt — Highflyer Adult Literacy Hub
 # https://godsguidedickson18-wq.github.io/highflyeraec/
 # ─────────────────────────────────────────────────────────────────────────────
 

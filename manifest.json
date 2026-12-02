@@ -1,5 +1,5 @@
 {
-  "name": "Highflyer Adult Education Centre",
+  "name": "Highflyer Adult Literacy Hub",
   "short_name": "Highflyer AEC",
   "description": "Affordable adult literacy classes in Port Harcourt, Rivers State, Nigeria. Learn to read, write, and communicate with confidence.",
   "start_url": "/highflyeraec/",
@@ -43,7 +43,7 @@
     {
       "name": "Contact Us",
       "short_name": "Contact",
-      "description": "Call or message Highflyer Adult Education Centre",
+      "description": "Call or message Highflyer Adult Literacy Hub",
       "url": "/highflyeraec/contact.html",
       "icons": [{ "src": "icons/icon-96x96.png", "sizes": "96x96" }]
     },
@@ -62,14 +62,14 @@
       "sizes": "390x844",
       "type": "image/jpeg",
       "form_factor": "narrow",
-      "label": "Highflyer Adult Education Centre — Home"
+      "label": "Highflyer Adult Literacy Hub — Home"
     },
     {
       "src": "https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=1280&h=800&auto=format&fit=crop&q=80",
       "sizes": "1280x800",
       "type": "image/jpeg",
       "form_factor": "wide",
-      "label": "Highflyer Adult Education Centre — Programmes"
+      "label": "Highflyer Adult Literacy Hub — Programmes"
     }
   ],
 

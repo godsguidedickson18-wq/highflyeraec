@@ -175,7 +175,7 @@ async function submitEnrol(e) {
     toast('✅ Enquiry received for ' + fn + '! We will contact you within 24 hours.');
     document.getElementById('enrolForm').reset();
   } else {
-    toast('⚠️ Could not send. Please call us on +234 906 842 7526.');
+    toast('⚠️ Could not send. Please call us on +234 902 022 9248.');
   }
 }
 
@@ -206,40 +206,18 @@ async function submitContact(e) {
     toast('✅ Message sent! We will be in touch soon, ' + nm + '.');
     document.getElementById('contactForm').reset();
   } else {
-    toast('⚠️ Could not send. Please call us on +234 906 842 7526.');
+    toast('⚠️ Could not send. Please call us on +234 902 022 9248.');
   }
 }
 
 /* ── ARTICLE MODAL (news.html) ── */
 const ARTICLES = [
   {
-    date: 'April 2026',
-    title: 'Our 2026 Intake Is Now Open — More Classes Than Ever Before',
-    img: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1200&auto=format&fit=crop&q=80',
-    content: `
-      <p>We are thrilled to announce that Highflyer Adult Literacy Hub's 2026 intake is officially open — and this year, we are bigger and better than ever.</p>
-      <p>For the first time, we are running <strong>Saturday morning sessions</strong> at our Rumuogholu Centre, specifically designed for learners whose weekday schedules make it impossible to attend Monday–Thursday classes. These sessions run from 9:00 AM to 1:00 PM and cover Foundation and Builder's Class levels.</p>
-      <p>We are also opening our <strong>new Eleme Foundation cohort</strong> — bringing our teaching closer to communities in the eastern axis of Port Harcourt who have always had to travel. The Eleme Outreach Centre will begin accepting learners from May 2026.</p>
-      <h3>Why now?</h3>
-      <p>Since opening in 2022, we have served over 500 adults across Rivers State. But we know that for every person who has come through our doors, there are many more who never heard about us, could not make the class times, or live too far away to attend. This expansion is our answer to that challenge.</p>
-      <h3>What is available in 2026?</h3>
-      <ul>
-        <li>Foundation Class (Beginners): Mon/Wed or Tue/Thu — Morning and Evening sessions</li>
-        <li>Builder's Class (Intermediate): Mon/Wed or Saturday — Multiple time options</li>
-        <li>Expression Class (Advanced): Tue/Thu — Morning and Evening sessions</li>
-        <li>New Saturday cohort: Foundation and Builder's at Rumuogholu Centre</li>
-        <li>Eleme Foundation cohort (New): Starting May 2026</li>
-      </ul>
-      <p>Places fill quickly, especially in the evening sessions which are popular among working adults and market traders. If you or someone you know has been waiting for the right time — this is it.</p>
-      <p>To enquire, call or WhatsApp <strong>+234 906 842 7526</strong>, walk into any of our centres, or fill in the enquiry form on this website. No pressure. No judgement. Just a warm welcome.</p>
-    `
-  },
-  {
     date: 'March 2026',
     title: 'How Highflyer Is Reaching the Communities That Need Us Most',
     img: 'https://images.unsplash.com/photo-1560252829-804f1aedf1be?w=1200&auto=format&fit=crop&q=80',
     content: `
-      <p>Since 2022, Highflyer Adult Literacy Hub has been teaching adults to read, write, and communicate in a single room behind Town Hall, 26 Rumuogholu Road. But the people who need us most are not always the ones who find us first.</p>
+      <p>Since 2022, Highflyer Adult Literacy Hub has been teaching adults to read, write, and communicate in a single room behind Town Hall, 28 Rumuogholu Road. But the people who need us most are not always the ones who find us first.</p>
       <p>They are the market trader who walks past our signpost every morning but has never felt brave enough to stop. The church member who mouths the hymns from memory because they cannot read the words. The grandfather who nods along when his grandchildren read their schoolwork aloud — hoping no one notices.</p>
       <p>Reaching those people requires more than a website and a phone number. It requires going to where they already are.</p>
       <h3>Taking the message to the market</h3>
@@ -254,7 +232,7 @@ const ARTICLES = [
         <li>A private follow-up call for anyone who expresses interest</li>
         <li>Full confidentiality for anyone who decides to enquire or enrol</li>
       </ul>
-      <p>If you know someone who needs us, please share this page with them. That small act could change everything. Call us on <strong>+234 906 842 7526</strong>.</p>
+      <p>If you know someone who needs us, please share this page with them. That small act could change everything. Call us on <strong>+234 902 022 9248</strong>.</p>
     `
   },
   {
@@ -296,7 +274,7 @@ const ARTICLES = [
         <li><strong>Making jokes.</strong> Even affectionate teasing about reading or writing can be deeply wounding.</li>
         <li><strong>Pressuring for speed.</strong> Pressing a learner to "finish quickly" undermines the confidence they are building.</li>
       </ul>
-      <p>The adult learner in your home is doing something extraordinary. They are rewriting the story of their own life. If you have questions about how to support them, reach out to us directly at <strong>+234 906 842 7526</strong>. We are here for the whole family.</p>
+      <p>The adult learner in your home is doing something extraordinary. They are rewriting the story of their own life. If you have questions about how to support them, reach out to us directly at <strong>+234 902 022 9248</strong>. We are here for the whole family.</p>
     `
   }
 ];
